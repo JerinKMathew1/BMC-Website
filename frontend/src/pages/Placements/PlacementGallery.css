@@ -1,0 +1,141 @@
+.placement-container {
+  min-height: 110vh;
+  background: linear-gradient(to bottom right, #eff6ff, #e0e7ff);
+  padding-top: 60px;
+  margin-top: 130px;
+padding-bottom: 80px;
+
+}
+
+.placement-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.placement-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.placement-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1276cc;
+  margin-bottom: 16px;
+}
+
+.placement-underline {
+  width: 300px;
+  height: 4px;
+  background-color: #3b82f6;
+  margin: 0 auto;
+  border-radius: 9999px;
+}
+
+.placement-grid {
+  display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* responsive */
+
+  gap: 24px;
+}
+
+.placement-card {
+  position: relative;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+
+}
+
+.placement-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.placement-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+}
+
+.placement-image-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  aspect-ratio: 3 / 4; /* Optional: Keep same card shape */
+}
+
+.placement-image {
+  width: 100%;
+  height: auto; /* Maintain original aspect */
+  display: block;
+  transition: transform 0.5s ease;
+  transform: scale(1);
+  border-radius: 12px;
+  object-fit: contain; /* 🔥 Important: show full image */
+  background-color: #f9fafb; /* Optional: for transparent images */
+}
+
+.placement-card:hover .placement-image {
+  transform: scale(1.1);
+}
+
+.placement-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.2), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.placement-card:hover .placement-overlay {
+  opacity: 1;
+}
+
+
+
+.placement-load-more {
+  text-align: center;
+  margin-top: 48px;
+}
+
+.placement-button {
+  background-color: #3b82f6;
+  color: white;
+  font-weight: 600;
+  padding: 12px 32px;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
+}
+
+.placement-button:hover {
+  background-color: #2563eb;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.4);
+}
+
+
+@media (max-width: 768px) {
+  .placement-grid {
+    grid-template-columns: repeat(2, 1fr); /* tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .placement-grid {
+    grid-template-columns: repeat(1, 1fr); /* phones */
+  }
+
+  .placement-title {
+    font-size: 1.8rem;
+  }
+
+  .placement-button {
+    width: 100%;
+  }
+}

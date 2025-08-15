@@ -1,0 +1,90 @@
+.table-container {
+ 
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  overflow-x: auto;
+  
+}
+
+.space3{
+    height: 20px;
+}
+.table-container h2 {
+  background-color: #E9F7FF;;
+  color: #ffffff;
+  padding: 10px;
+  margin: 0 0 10px 0;
+  text-align: center;
+ 
+}
+
+.scholars-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.scholars-table th,
+.scholars-table td {
+  border: 1px solid #385ced;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.scholars-table th {
+  background-color: #3681ea;
+  color: #ffffff;
+}
+
+.scholars-table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+
+@media screen and (max-width: 768px) {
+  .scholars-table {
+    border: 0;
+    
+  }
+
+  .scholars-table thead {
+    display: none;
+    
+  }
+
+  .scholars-table tr {
+    margin-bottom: 15px;
+    display: block;
+    
+    border: 1px solid #74a4e7;
+    
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    
+  }
+
+  .scholars-table td {
+    display: block;
+    
+    text-align: right;
+    
+    border-bottom: 1px solid #ddd;
+    position: relative;
+    padding-left: 50%;
+  }
+
+  .scholars-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    width: calc(50% - 20px);
+    padding-right: 10px;
+    white-space: nowrap;
+    text-align: left;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .scholars-table td:last-child {
+    border-bottom: 0;
+  }
+}

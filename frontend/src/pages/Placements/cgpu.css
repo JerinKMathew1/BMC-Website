@@ -1,0 +1,585 @@
+
+        .cgpuplacement-page {
+          font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+          line-height: 1.6;
+          color: #333;
+        }
+
+        .cgpucontainer {
+          max-width: 1200px;
+          margin: 0 auto;
+ 
+          padding: 7rem;
+        }
+
+  /* Hero Section */
+.cgpucareer-hero {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  max-height: 800px;
+  overflow: hidden;
+    margin-top: 80px; /* Adjust based on header height */
+
+}
+
+.cgpucareer-hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.cgpucareer-hero__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cgpucareer-hero__content {
+  text-align: center;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cgpucareer-hero__title {
+  color: white;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.cgpucareer-hero__highlight {
+
+  display: inline-block;
+  position: relative;
+}
+
+.cgpucareer-hero__highlight::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: currentColor;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cgpucareer-hero {
+    height: 60vh;
+  }
+  
+  .cgpucareer-hero__title {
+    font-size: 2rem;
+  }
+}
+
+
+        .number-bg {
+          font-size: 20rem;
+          font-weight: 900;
+          color: white;
+          transform: rotate(15deg);
+        }
+
+        /* Stats Section */
+        .stats-section {
+          padding: 4rem 0;
+          background: #f8fafc;
+        }
+
+        .stats-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 2rem;
+        }
+
+        .stat-card {
+          background: white;
+          padding: 2.5rem 2rem;
+          border-radius: 20px;
+          text-align: center;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+          transition: transform 0.3s ease;
+          border-top: 4px solid #667eea;
+        }
+
+        .stat-card:hover {
+          transform: translateY(-5px);
+        }
+
+        .stat-icon {
+          color: #667eea;
+          margin-bottom: 1rem;
+          display: flex;
+          justify-content: center;
+        }
+
+        .stat-number {
+          font-size: 3rem;
+          font-weight: 900;
+          color: #2d3748;
+          margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+          font-size: 1.1rem;
+          color: #718096;
+          font-weight: 500;
+        }
+
+        /* About Section */
+        .cgpuabout-section {
+          padding: 6rem 0;
+          background: white;
+        }
+
+        .cgpusection-content {
+          display: grid;
+          grid-template-columns: 2fr 1fr;
+          gap: 4rem;
+          align-items: start;
+        }
+
+        .cgpusection-title {
+          font-size: 2.5rem;
+          font-weight: 800;
+          color: #2d3748;
+          margin-bottom: 2rem;
+          position: relative;
+        }
+
+        .cgpusection-title.center {
+          text-align: center;
+        }
+
+        .cgpusection-title::after {
+          content: '';
+          position: absolute;
+          bottom: -10px;
+          left: 0;
+          width: 80px;
+          height: 4px;
+          background: linear-gradient(90deg, #667eea, #764ba2);
+          border-radius: 2px;
+        }
+
+        .cgpusection-title.center::after {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+
+        .cgpucontent-text p {
+          margin-bottom: 1.5rem;
+          font-size: 1.1rem;
+          line-height: 1.8;
+          color: #4a5568;
+        }
+
+        .cgpuhighlight-stats {
+          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          border-radius: 20px;
+          padding: 2rem;
+          color: white;
+        }
+
+        .cgpuhighlight-stat {
+          text-align: center;
+          margin-bottom: 2rem;
+        }
+
+        .cgpuhighlight-stat:last-child {
+          margin-bottom: 0;
+        }
+
+        .highlight-number {
+          font-size: 2.5rem;
+          font-weight: 900;
+          margin-bottom: 0.5rem;
+        }
+
+        .highlight-label {
+          font-size: 1rem;
+          opacity: 0.9;
+        }
+
+        /* Services Section */
+        .services-section {
+          padding: 6rem 0;
+          background: #f8fafc;
+        }
+
+        .services-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+          gap: 2rem;
+          margin-top: 3rem;
+        }
+
+        .service-card {
+          background: white;
+          padding: 2.5rem 2rem;
+          border-radius: 20px;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+          transition: all 0.3s ease;
+          text-align: center;
+        }
+
+        .service-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          color: white;
+          width: 80px;
+          height: 80px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: 0 auto 1.5rem;
+        }
+
+        .service-title {
+          font-size: 1.5rem;
+          font-weight: 700;
+          color: #2d3748;
+          margin-bottom: 1rem;
+        }
+
+        .service-description {
+          color: #718096;
+          line-height: 1.6;
+        }
+
+        /* Recruiters Section */
+ /* ===== Recruiters Section ===== */
+.recruiters {
+  padding: 4rem 0;
+  background: #f9f9ff;
+}
+
+.recruiters__cgpucontainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.recruiters__title {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: #2a2a2a;
+  margin-bottom: 2.5rem;
+  text-align: center;
+  position: relative;
+}
+
+.recruiters__title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #6e45e2, #88d3ce);
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+/* Recruiters Grid */
+.recruiters__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+  place-items: center;
+}
+
+/* Recruiter Card */
+.recruiter-card {
+  width: 100%;
+  height: 120px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.recruiter-card:hover {
+  transform: translateY(-5px);
+}
+
+.recruiter-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #6e45e2, #88d3ce);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.recruiter-card:hover::before {
+  opacity: 1;
+}
+
+.recruiter-card__logo {
+  max-width: 80%;
+  max-height: 60px;
+  object-fit: contain; /* Prevents distortion */
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+.recruiter-card:hover .recruiter-card__logo {
+  filter: grayscale(0%); /* Color on hover */
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .recruiters__grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1rem;
+  }
+
+  .recruiter-card {
+    height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .recruiters__grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+          .hero-overlay {
+            flex-direction: column;
+            padding: 2rem;
+            text-align: center;
+          }
+
+          .hero-title {
+            font-size: 2.5rem;
+          }
+
+          .cgpusection-content {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+          }
+
+          .stats-grid,
+          .services-grid {
+            grid-template-columns: 1fr;
+          }
+
+          .recruiters-grid {
+            grid-template-columns: repeat(2, 1fr);
+          }
+
+          .cgpucontainer {
+            padding: 0 1rem;
+          }
+
+          .number-bg {
+            font-size: 10rem;
+          }
+        }
+
+        .placement-gallery-section {
+          padding: 2rem;
+          background-color: #ffffff;
+        }
+        .placement-highlights {
+          padding: 6rem 0;
+          background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+          overflow: hidden;
+        }
+
+        .highlights-cgpucontainer {
+          max-width: 100%;
+          margin: 0 auto;
+        }
+
+        .cgpusection-title {
+          text-align: center;
+          font-size: 3rem;
+          font-weight: 900;
+          color: #2d3748;
+          margin-bottom: 4rem;
+          letter-spacing: 2px;
+          position: relative;
+        }
+
+        .cgpusection-title::after {
+          content: '';
+          position: absolute;
+          bottom: -15px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 100px;
+          height: 4px;
+          background: linear-gradient(90deg, #667eea, #764ba2);
+          border-radius: 2px;
+        }
+
+        .scroll-cgpucontainer {
+          width: 100%;
+          overflow: hidden;
+          margin-bottom: 2rem;
+          position: relative;
+        }
+
+        .scroll-cgpucontainer::before,
+        .scroll-cgpucontainer::after {
+          content: '';
+          position: absolute;
+          top: 0;
+          width: 100px;
+          height: 100%;
+          z-index: 2;
+          pointer-events: none;
+        }
+
+        .scroll-cgpucontainer::before {
+          left: 0;
+          background: linear-gradient(to right, rgba(245,247,250,1), rgba(245,247,250,0));
+        }
+
+        .scroll-cgpucontainer::after {
+          right: 0;
+          background: linear-gradient(to left, rgba(245,247,250,1), rgba(245,247,250,0));
+        }
+
+        .scroll-track {
+          display: flex;
+          gap: 1.5rem;
+          width: fit-content;
+          animation-duration: 30s;
+          animation-timing-function: linear;
+          animation-iteration-count: infinite;
+        }
+
+        .scroll-left {
+          animation-name: scrollLeft;
+        }
+
+        .scroll-right {
+          animation-name: scrollRight;
+        }
+
+        @keyframes scrollLeft {
+          0% {
+            transform: translateX(0);
+          }
+          100% {
+            transform: translateX(-50%);
+          }
+        }
+
+        @keyframes scrollRight {
+          0% {
+            transform: translateX(-50%);
+          }
+          100% {
+            transform: translateX(0);
+          }
+        }
+
+        .cgpuimage-card {
+          flex-shrink: 0;
+          width: 200px;
+          height: 300px;
+          border-radius: 15px;
+          overflow: hidden;
+          position: relative;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+          transition: all 0.3s ease;
+     
+        }
+
+        .cgpuimage-card:hover {
+          transform: translateY(-5px) scale(1.02);
+          box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .cgpuimage-card img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform 0.3s ease;
+        }
+
+        .cgpuimage-card:hover img {
+          transform: scale(1.1);
+        }
+
+   
+        .cgpuimage-card:hover .cgpuimage-overlay {
+          opacity: 1;
+        }
+
+     
+
+        .image-label {
+          font-size: 1.1rem;
+          font-weight: 600;
+          text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        /* Pause animation on hover */
+        .scroll-track:hover {
+          animation-play-state: paused;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+          .cgpusection-title {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+          }
+
+          .cgpuimage-card {
+            width: 250px;
+            height: 170px;
+          }
+
+          .scroll-track {
+            gap: 1rem;
+          }
+
+          .scroll-cgpucontainer::before,
+          .scroll-cgpucontainer::after {
+            width: 50px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .cgpuimage-card {
+            width: 200px;
+            height: 140px;
+          }
+
+          .cgpusection-title {
+            font-size: 1.5rem;
+          }
+        }

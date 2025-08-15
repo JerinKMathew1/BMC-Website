@@ -1,0 +1,410 @@
+.nss-page {
+  font-family: Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+
+/* ===== Banner ===== */
+.nss-banner {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 18rem;
+}
+
+.nss-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(34, 34, 34, 0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.nss-banner-title {
+  font-size: clamp(1.8rem, 2.5vw, 2.4rem);
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.nss-banner-subtitle {
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  opacity: 0.9;
+}
+
+/* ===== Content Layout ===== */
+.nss-content {
+  display: flex;
+  gap: 2.5rem;
+  padding: 2.5rem 0;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Left column fixed width, sticky */
+.nss-left {
+  flex: 0 0 450px;
+  position: sticky;
+  top: 20px;
+  align-self: flex-start;
+  height: fit-content;
+}
+
+/* Right column scrollable on desktop */
+.nss-right {
+  flex: 1;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* ===== Left Column ===== */
+.nss-heading {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  font-weight: bold;
+  padding-left: 0;
+  text-align: center;
+}
+
+.nss-logo {
+  width: 160px;
+  display: block;
+  margin: 0 auto 1rem;
+  animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.nss-quote {
+  font-style: italic;
+  margin-bottom: 1rem;
+  color: #555;
+  text-align: center;
+}
+
+.nss-subheading {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  padding: 0.4rem 1rem;
+  text-align: center;
+}
+
+.nss-benefits {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.nss-benefits li {
+  margin-bottom: 0.6rem;
+}
+
+/* ===== Index Section ===== */
+.sticky-index {
+  position: sticky;
+  top: 100px;
+  align-self: flex-start;
+}
+
+.nss-index {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.nss-index-btn {
+  padding: 10px 14px;
+  text-align: left;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.nss-index-btn:hover {
+  background: #f0f0f0;
+}
+
+.nss-index-btn.active {
+  background: #3b82f6;
+  color: white;
+  font-weight: bold;
+}
+
+/* ===== Right Column ===== */
+.nss-description {
+  margin-bottom: 1rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.nss-images {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.nss-images img {
+  width: 48%;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.nss-images img:hover {
+  transform: scale(1.02);
+}
+
+/* ===== Full-width image ===== */
+.nss-full-image {
+  margin-top: 1rem;
+}
+
+.nss-full-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.nss-full-image img:hover {
+  transform: scale(1.01);
+}
+
+/* ===== Button ===== */
+.nss-more-btn {
+  background-color: transparent;
+  border: 1px solid #007bff;
+  color: #007bff;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 1rem auto;
+}
+
+.nss-more-btn:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* ===== Campus programmes ===== */
+.gallery {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.gallery-item {
+  text-align: center;
+  width: 200px;
+}
+
+.gallery-item img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-caption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+  font-weight: bold;
+}
+
+.modal-caption {
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .nss-content {
+    gap: 2rem;
+    padding: 2rem 0;
+    flex-direction: column;
+  }
+  .nss-left,
+  .nss-right {
+    flex: unset;
+    position: static;
+    max-height: unset;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 768px) {
+  .nss-banner {
+    height: 14rem;
+  }
+
+  .nss-content {
+    flex-direction: column;
+    padding: 1.5rem 0;
+  }
+
+  .nss-left,
+  .nss-right {
+    padding: 0;
+  }
+
+  .nss-heading,
+  .nss-subheading {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .nss-logo {
+    width: 120px;
+    margin-bottom: 0.8rem;
+  }
+
+  .nss-quote {
+    text-align: center;
+    font-size: 0.95rem;
+  }
+
+  .sticky-index {
+    position: static;
+  }
+
+  .nss-index {
+    padding: 12px;
+    align-items: stretch;
+  }
+
+  .nss-images {
+    flex-direction: column;
+  }
+
+  .nss-images img,
+  .nss-full-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 480px) {
+  .nss-banner-title {
+    font-size: 1.4rem;
+  }
+  .nss-banner-subtitle {
+    font-size: 0.9rem;
+  }
+  .nss-content {
+    padding: 1rem 0;
+  }
+}
+
+
+/* volunteer secretaries */
+
+.secretaries-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.secretary-card {
+  text-align: center;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 500px;
+}
+
+.secretary-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.secretary-photo {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid transparent;
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(135deg, #4facfe, #00f2fe) border-box;
+  transition: border 0.3s ease;
+}
+
+.secretary-card:hover .secretary-photo {
+  border: 4px solid #4facfe;
+}
+
+.secretary-position {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #333;
+  font-size: 16px;
+  text-align: center;
+}
+
+.secretary-name {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #666;
+  font-style: italic;
+  text-align: center;
+}
+
+
+/* Achievement Table */
+
+.nss-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 15px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.nss-table th, 
+.nss-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.nss-table th {
+  background-color: #4facfe;
+  color: white;
+  font-weight: bold;
+}
+
+.nss-table tr:hover {
+  background-color: #72d6f8;
+}
+
+.nss-table td {
+  color: #333;
+}

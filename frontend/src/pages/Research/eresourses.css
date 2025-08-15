@@ -1,0 +1,43 @@
+.image-container {
+  
+  text-align: center;
+  margin: 30px 0;
+  background: #E9F7FF;
+}
+.space4{
+  height: 150px;
+}
+
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.library-resources {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #333;
+  background-color: #fdfdfd;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.library-resources h1 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 30px;
+}
+
+.library-resources h2 {
+  color: #006699;
+  margin-top: 25px;
+}
+
+.library-resources p {
+  text-align: justify;
+}

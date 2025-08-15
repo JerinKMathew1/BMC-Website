@@ -1,0 +1,40 @@
+.table-container {
+  padding: 20px;
+   background: #E9F7FF;
+}
+
+.table-container h2 {
+  background-color: #E9F7FF;
+  color: rgb(18, 25, 218);
+  padding: 10px;
+  text-align: center;
+}
+
+.patent-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.patent-table th, .patent-table td {
+  border: 1px solid #7074e6;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.patent-table th {
+  background-color: #E9F7FF;
+  color: rgb(22, 104, 228);
+}
+
+.patent-table tbody tr:nth-child(even) {
+  background-color: #e8ffe8;
+}
+
+.patent-table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.patent-table td {
+  vertical-align: top;
+}

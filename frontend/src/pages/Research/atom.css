@@ -1,0 +1,370 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.atom-container {
+  margin-top: 150px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #E9F7FF;
+  min-height: 100vh;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header Styles */
+.atom-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.title {
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: -0.02em;
+}
+
+.title-underline {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Main Content */
+.atom-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+
+/* Image Section */
+.atom-image-wrapper {
+  position: relative;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.atom-image {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  display: block;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.atom-image:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.image-caption {
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #555;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+/* Text Content */
+.atom-text {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.section-title {
+  color: #2c3e50;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #3498db;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background: #e74c3c;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+section:last-child {
+  margin-bottom: 0;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Footer */
+.atom-footer {
+  background: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.meta-item {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive Design */
+
+/* Tablet - 768px and up */
+@media (min-width: 768px) {
+  .atom-content {
+    grid-template-columns: 1fr 1.5fr;
+    gap: 3rem;
+    align-items: start;
+  }
+  
+  .atom-header {
+    padding: 3rem 2rem;
+  }
+  
+  .atom-text {
+    padding: 2.5rem;
+  }
+  
+  .project-meta {
+    justify-content: space-around;
+  }
+}
+
+/* Desktop - 1024px and up */
+@media (min-width: 1024px) {
+  .atom-content {
+    padding: 3rem 2rem;
+    gap: 4rem;
+  }
+  
+  .atom-text {
+    padding: 3rem;
+  }
+  
+  p {
+    font-size: 1.15rem;
+    line-height: 1.9;
+  }
+  
+  .section-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* Large Desktop - 1200px and up */
+@media (min-width: 1200px) {
+  .atom-content {
+    grid-template-columns: 500px 1fr;
+    gap: 5rem;
+  }
+  
+  .atom-image-wrapper {
+    position: sticky;
+    top: 2rem;
+  }
+}
+
+/* Mobile - 480px and down */
+@media (max-width: 480px) {
+  .atom-container {
+    font-size: 14px;
+  }
+  
+  .atom-header {
+    padding: 1.5rem 1rem;
+  }
+  
+  .atom-content {
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+  
+  .atom-text {
+    padding: 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 1.3rem;
+  }
+  
+  p {
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: left;
+  }
+  
+  .project-meta {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .meta-item {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
+
+/* Very Small Mobile - 320px and down */
+@media (max-width: 320px) {
+  .atom-content {
+    padding: 0.5rem;
+  }
+  
+  .atom-text {
+    padding: 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.2rem;
+  }
+  
+  p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .atom-container {
+    background: white;
+    color: black;
+  }
+  
+  .atom-header {
+    background: none;
+    border-bottom: 2px solid #333;
+  }
+  
+  .title {
+    color: #333;
+    text-shadow: none;
+  }
+  
+  .atom-content {
+    grid-template-columns: 1fr;
+    box-shadow: none;
+  }
+  
+  .atom-image-wrapper,
+  .atom-text {
+    background: white;
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+  
+  .atom-footer {
+    background: none;
+    border-top: 2px solid #333;
+  }
+}
+
+/* Accessibility and Motion */
+@media (prefers-reduced-motion: reduce) {
+  .atom-image {
+    transition: none;
+  }
+  
+  .atom-image:hover {
+    transform: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .atom-container {
+    background: #000;
+    color: #fff;
+  }
+  
+  .atom-text,
+  .atom-image-wrapper {
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+  }
+  
+  .section-title {
+    color: #000;
+    border-bottom-color: #000;
+  }
+}
+
+/* Focus States for Accessibility */
+.atom-image:focus {
+  outline: 3px solid #3498db;
+  outline-offset: 2px;
+}
+
+/* Loading State */
+.atom-image[loading="lazy"] {
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

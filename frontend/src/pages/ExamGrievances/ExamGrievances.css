@@ -1,0 +1,225 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+  }
+  
+  .exam-container {
+    min-height: 100vh;
+    background-color: #E9F7FF;
+    padding-top: 224px;
+  }
+  
+  /* Main Content */
+  .exam-main-content {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .exam-content-wrapper {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+  
+  /* Sidebar */
+  .exam-sidebar {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: static;
+    width: 312px;
+  }
+  
+  .exam-sidebar h3 {
+    color: #1276CC;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+  
+  .exam-sidebar-menu {
+    list-style: none;
+  }
+  
+  .exam-sidebar-menu li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    color: #666;
+  }
+  
+  .exam-sidebar-menu li:hover {
+    background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+    color: #1276CC;
+  }
+  
+  .exam-sidebar-menu li.exam-active {
+    background: linear-gradient(135deg, #49C2F1 0%, #1276CC 100%);
+    color: white;
+    font-weight: 500;
+  }
+  
+  /* Grievance Content */
+  .exam-content {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 818px;
+    margin-left: 140px;
+  }
+  
+  .exam-content-header {
+    margin-bottom: 30px;
+  }
+  
+  .exam-content-header h2 {
+    color: #1276CC;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  .exam-content-header p {
+    color: #666;
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+  
+  .exam-content-header p.exam-subtitle {
+    font-weight: 500;
+    margin-bottom: 15px;
+  }
+  
+  .exam-content-header p.exam-description {
+    font-size: 1rem;
+  }
+  
+  /* Grievance Cards */
+  .exam-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .exam-card {
+    border: 1px solid #E0E0E0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+  
+  .exam-card:hover {
+    box-shadow: 0 4px 15px rgba(73, 194, 241, 0.2);
+    border-color: #49C2F1;
+  }
+  
+  .exam-card-header {
+    background: linear-gradient(135deg, #F8FBFF 0%, #E3F2FD 100%);
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .exam-card-header:hover {
+    background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+  }
+  
+  .exam-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    color: #1276CC;
+    font-size: 1.1rem;
+  }
+  
+  .exam-expand-icon {
+    color: #49C2F1;
+    transition: transform 0.3s ease;
+  }
+  
+  .exam-card-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background: white;
+  }
+  
+  .exam-card-content.exam-expanded {
+    max-height: 1000px;
+    padding: 24px;
+  }
+  
+  .exam-card-content ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .exam-card-content li {
+    padding: 8px 0;
+    border-bottom: 1px solid #F0F0F0;
+    color: #555;
+    line-height: 1.6;
+    position: relative;
+    padding-left: 20px;
+  }
+  
+  .exam-card-content li:last-child {
+    border-bottom: none;
+  }
+  
+  .exam-card-content li::before {
+    content: '•';
+    color: #49C2F1;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .exam-content-wrapper {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    .exam-sidebar {
+      position: relative;
+      top: 0;
+      left: 19px;
+    }
+  
+    .exam-main-content {
+      padding: 20px 15px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .exam-content {
+      padding: 20px;
+      width: 300px;
+      margin-left: 25px;
+    }
+  
+    .exam-card-header {
+      padding: 15px;
+    }
+  
+    .exam-header-left {
+      font-size: 1rem;
+    }
+  }
